@@ -1,0 +1,11 @@
+pymupdf
+pytesseract
+langchain
+langchain-community
+chromadb
+sentence-transformers
+rank_bm25
+streamlit
+ollama
+ragas
+pandas
