@@ -1,10 +1,11 @@
 pymupdf
-pytesseract
+rapidocr-onnxruntime
+transformers
+sentence-transformers
+chromadb
+rank_bm25
 langchain
 langchain-community
-chromadb
-sentence-transformers
-rank_bm25
 streamlit
 ollama
 ragas
