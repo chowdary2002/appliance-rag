@@ -46,6 +46,22 @@ def is_english(text: str) -> bool:
     return en >= other
 
 
+# Some PDFs (e.g. the Samsung manual) store "fi"/"fl" ligatures in a broken order,
+# so "filter" is extracted as "fliter", "sufficient" as "suffci ient", "floor" as "fol or".
+LIGATURE_FIXES = [
+    (re.compile(r"fci i"), "fici"),     # suffci ient -> sufficient, effci iency -> efficiency
+    (re.compile(r"fni "), "fin"),       # fni al -> final, fni ished -> finished
+    (re.compile(r"fol "), "flo"),       # fol or -> floor, overfol w -> overflow
+    (re.compile(r"fliter"), "filter"),  # fliter -> filter
+]
+
+
+def fix_ligatures(text: str) -> str:
+    for pat, rep in LIGATURE_FIXES:
+        text = pat.sub(rep, text)
+    return text
+
+
 def normalize_line(line: str) -> str:
     """Used to spot repeated headers/footers: drop digits and extra spaces."""
     return re.sub(r"\s+", " ", re.sub(r"\d+", "", line)).strip().lower()
@@ -194,7 +210,7 @@ def extract_pdf(pdf_path: Path, use_ocr: bool):
                 lines.append(l)
             if not lines:
                 continue
-            text = re.sub(r"\s+", " ", " ".join(lines)).strip()
+            text = fix_ligatures(re.sub(r"\s+", " ", " ".join(lines)).strip())
             if len(text) < 3:
                 continue
             is_heading = (
@@ -219,9 +235,9 @@ def extract_pdf(pdf_path: Path, use_ocr: bool):
                 rows = t.extract()
                 if len(rows) < 2 or len(rows[0]) < 2:
                     continue
-                header = [(c or "").replace("\n", " ").strip() for c in rows[0]]
+                header = [fix_ligatures((c or "").replace("\n", " ").strip()) for c in rows[0]]
                 for row in rows[1:]:
-                    cells = [(c or "").replace("\n", " ").strip() for c in row]
+                    cells = [fix_ligatures((c or "").replace("\n", " ").strip()) for c in row]
                     cells = [c if re.search(r"\w", c) else "" for c in cells]
                     if sum(bool(c) for c in cells) < 2:     # need at least 2 filled cells
                         continue

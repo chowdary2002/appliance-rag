@@ -10,3 +10,4 @@ streamlit
 ollama
 ragas
 pandas
+matplotlib

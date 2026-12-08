@@ -1,0 +1,653 @@
+[
+  {
+    "id": "Q01",
+    "question": "What does error code 4C mean on my Samsung washer?",
+    "brand": "Samsung",
+    "appliance_type": "washer",
+    "file": "samsung_washer.pdf",
+    "gold_pages": [
+      52,
+      43
+    ],
+    "category": "error_code",
+    "answerable": true,
+    "reference_answer": "4C is a water supply problem: check the water supply line and the connection to the water lines/taps, then power the washer off, wait 2-3 minutes, power it on and try again. A clogged mesh filter can also cause 4C."
+  },
+  {
+    "id": "Q02",
+    "question": "My Samsung washer shows 5C. What should I do?",
+    "brand": "Samsung",
+    "appliance_type": "washer",
+    "file": "samsung_washer.pdf",
+    "gold_pages": [
+      52
+    ],
+    "category": "error_code",
+    "answerable": true,
+    "reference_answer": "5C means check the drain system: make sure the drain filter is not clogged; if it is clogged, clean the filter and restart the washer."
+  },
+  {
+    "id": "Q03",
+    "question": "What does the UB code mean on my Samsung washer?",
+    "brand": "Samsung",
+    "appliance_type": "washer",
+    "file": "samsung_washer.pdf",
+    "gold_pages": [
+      53
+    ],
+    "category": "error_code",
+    "answerable": true,
+    "reference_answer": "UB means check the spinning process: the load may be unbalanced. Balance the load in the drum, then press Start/Pause to resume, or power off, wait 2-3 minutes, power on and try again."
+  },
+  {
+    "id": "Q04",
+    "question": "My Samsung washer displays LC. What does it mean?",
+    "brand": "Samsung",
+    "appliance_type": "washer",
+    "file": "samsung_washer.pdf",
+    "gold_pages": [
+      52
+    ],
+    "category": "error_code",
+    "answerable": true,
+    "reference_answer": "LC means check for water leaks: power the washer off, check the drain system for leaks, and power it on once the leak is fixed. The drain system may drain water automatically."
+  },
+  {
+    "id": "Q05",
+    "question": "How do I turn on Child Lock on my Samsung washer?",
+    "brand": "Samsung",
+    "appliance_type": "washer",
+    "file": "samsung_washer.pdf",
+    "gold_pages": [
+      39
+    ],
+    "category": "how_to",
+    "answerable": true,
+    "reference_answer": "Press and hold Temp. and Rinse together for 3 seconds. The door locks, the Child Lock indicator turns on, and the control panel buttons become inactive. Repeat to deactivate."
+  },
+  {
+    "id": "Q06",
+    "question": "How often should I run the Self Clean cycle on my Samsung washer?",
+    "brand": "Samsung",
+    "appliance_type": "washer",
+    "file": "samsung_washer.pdf",
+    "gold_pages": [
+      40
+    ],
+    "category": "maintenance",
+    "answerable": true,
+    "reference_answer": "Run SELF CLEAN at least once a month or every 40 cycles, with the drum empty."
+  },
+  {
+    "id": "Q07",
+    "question": "How often should I clean the pump filter on my Samsung washer?",
+    "brand": "Samsung",
+    "appliance_type": "washer",
+    "file": "samsung_washer.pdf",
+    "gold_pages": [
+      44
+    ],
+    "category": "maintenance",
+    "answerable": true,
+    "reference_answer": "Clean the pump filter 5 or 6 times a year to prevent clogging."
+  },
+  {
+    "id": "Q08",
+    "question": "How long can I delay the end of a wash with Delay End on my Samsung washer?",
+    "brand": "Samsung",
+    "appliance_type": "washer",
+    "file": "samsung_washer.pdf",
+    "gold_pages": [
+      38
+    ],
+    "category": "how_to",
+    "answerable": true,
+    "reference_answer": "Delay End can be set from 1 to 24 hours in 1-hour increments; the hour shown is when the wash will finish."
+  },
+  {
+    "id": "Q09",
+    "question": "My Samsung washer does not drain or spin. What should I check?",
+    "brand": "Samsung",
+    "appliance_type": "washer",
+    "file": "samsung_washer.pdf",
+    "gold_pages": [
+      49
+    ],
+    "category": "troubleshooting",
+    "answerable": true,
+    "reference_answer": "Make sure the drain hose is not kinked or obstructed all the way to the drain (call for service if there is a drain restriction) and make sure the debris/drain filter is not clogged."
+  },
+  {
+    "id": "Q10",
+    "question": "How do I drain the water from my Samsung washer during a power failure?",
+    "brand": "Samsung",
+    "appliance_type": "washer",
+    "file": "samsung_washer.pdf",
+    "gold_pages": [
+      42
+    ],
+    "category": "how_to",
+    "answerable": true,
+    "reference_answer": "Use the emergency drain: unplug the washer, open the filter cover, put a large container below, pull out the emergency drain tube, open the tube cap and let the water drain, then close the cap, reinsert the tube and close the cover."
+  },
+  {
+    "id": "Q11",
+    "question": "My LG refrigerator is not cooling. What should I check?",
+    "brand": "LG",
+    "appliance_type": "refrigerator",
+    "file": "LG_fridge.pdf",
+    "gold_pages": [
+      51
+    ],
+    "category": "troubleshooting",
+    "answerable": true,
+    "reference_answer": "Check whether the refrigerator control is set to OFF (turn it on), whether it is in Demo Mode (which disables cooling), whether it is in a defrost cycle (wait 30 minutes), and whether it was recently installed (up to 24 hours to cool) or relocated (stand upright 24 hours before connecting power)."
+  },
+  {
+    "id": "Q12",
+    "question": "My new LG refrigerator's icemaker is not making ice. Why?",
+    "brand": "LG",
+    "appliance_type": "refrigerator",
+    "file": "LG_fridge.pdf",
+    "gold_pages": [
+      55
+    ],
+    "category": "troubleshooting",
+    "answerable": true,
+    "reference_answer": "If the refrigerator was recently installed or the icemaker recently connected, it can take up to 24 hours for the compartments to reach temperature and for the icemaker to start making ice."
+  },
+  {
+    "id": "Q13",
+    "question": "How often should I replace the Fresh Air Filter in my LG refrigerator?",
+    "brand": "LG",
+    "appliance_type": "refrigerator",
+    "file": "LG_fridge.pdf",
+    "gold_pages": [
+      29,
+      46
+    ],
+    "category": "maintenance",
+    "answerable": true,
+    "reference_answer": "Approximately every six months or when the filter icon turns on (replacement LT120F). After replacing, press and hold the Fresh Air Filter button for 3 seconds to reset."
+  },
+  {
+    "id": "Q14",
+    "question": "How do I turn on Sabbath mode on my LG refrigerator?",
+    "brand": "LG",
+    "appliance_type": "refrigerator",
+    "file": "LG_fridge.pdf",
+    "gold_pages": [
+      30
+    ],
+    "category": "how_to",
+    "answerable": true,
+    "reference_answer": "Touch the display, then press and hold the Freezer and Wi-Fi buttons for 3 seconds until 'sb' appears. It turns off automatically after 96 hours, or press the same buttons for 3 seconds."
+  },
+  {
+    "id": "Q15",
+    "question": "How do I lock the control panel on my LG refrigerator?",
+    "brand": "LG",
+    "appliance_type": "refrigerator",
+    "file": "LG_fridge.pdf",
+    "gold_pages": [
+      29
+    ],
+    "category": "how_to",
+    "answerable": true,
+    "reference_answer": "Press and hold the Lock button until the lock icon appears; press and hold Lock for about three seconds again to unlock."
+  },
+  {
+    "id": "Q16",
+    "question": "What is the default freezer temperature on my LG refrigerator?",
+    "brand": "LG",
+    "appliance_type": "refrigerator",
+    "file": "LG_fridge.pdf",
+    "gold_pages": [
+      28
+    ],
+    "category": "spec",
+    "answerable": true,
+    "reference_answer": "The default freezer temperature is 0°F (-18°C); it can be set from -6°F to 8°F (-21°C to -13°C)."
+  },
+  {
+    "id": "Q17",
+    "question": "My LG refrigerator makes a gurgling noise. Is that normal?",
+    "brand": "LG",
+    "appliance_type": "refrigerator",
+    "file": "LG_fridge.pdf",
+    "gold_pages": [
+      59
+    ],
+    "category": "troubleshooting",
+    "answerable": true,
+    "reference_answer": "Yes, gurgling is normal operation: it is refrigerant flowing through the cooling system."
+  },
+  {
+    "id": "Q18",
+    "question": "Water is dispensing slowly from my LG refrigerator. What should I do?",
+    "brand": "LG",
+    "appliance_type": "refrigerator",
+    "file": "LG_fridge.pdf",
+    "gold_pages": [
+      56
+    ],
+    "category": "troubleshooting",
+    "answerable": true,
+    "reference_answer": "The water filter may be exhausted; replace the water filter (approximately every six months, when the filter indicator turns on, or when output decreases)."
+  },
+  {
+    "id": "Q19",
+    "question": "My LG refrigerator was just installed and feels warm. Is something wrong?",
+    "brand": "LG",
+    "appliance_type": "refrigerator",
+    "file": "LG_fridge.pdf",
+    "gold_pages": [
+      53
+    ],
+    "category": "troubleshooting",
+    "answerable": true,
+    "reference_answer": "Probably not: after installation it may take up to 24 hours for each compartment to reach the desired temperature."
+  },
+  {
+    "id": "Q20",
+    "question": "How do I change the power level on my GE microwave?",
+    "brand": "GE",
+    "appliance_type": "microwave",
+    "file": "ge_vernoa_microwave.pdf",
+    "gold_pages": [
+      8
+    ],
+    "category": "how_to",
+    "answerable": true,
+    "reference_answer": "Press Power Level repeatedly to select 0-10, enter the cooking time, then press Start. Power level can only be changed with Time Cook or Time Defrost."
+  },
+  {
+    "id": "Q21",
+    "question": "How do I lock the controls on my GE microwave so children can't use it?",
+    "brand": "GE",
+    "appliance_type": "microwave",
+    "file": "ge_vernoa_microwave.pdf",
+    "gold_pages": [
+      12
+    ],
+    "category": "how_to",
+    "answerable": true,
+    "reference_answer": "Press and hold Cancel/Off for about three seconds to lock or unlock; the lock indicator lights when locked."
+  },
+  {
+    "id": "Q22",
+    "question": "How do I set the clock on my GE microwave?",
+    "brand": "GE",
+    "appliance_type": "microwave",
+    "file": "ge_vernoa_microwave.pdf",
+    "gold_pages": [
+      12
+    ],
+    "category": "how_to",
+    "answerable": true,
+    "reference_answer": "Press Clock, enter the time of day, then press Clock again."
+  },
+  {
+    "id": "Q23",
+    "question": "What does the Add 30 Sec button do on my GE microwave?",
+    "brand": "GE",
+    "appliance_type": "microwave",
+    "file": "ge_vernoa_microwave.pdf",
+    "gold_pages": [
+      9
+    ],
+    "category": "how_to",
+    "answerable": true,
+    "reference_answer": "Each press adds 30 seconds to the cooking time (up to 99 minutes 99 seconds) and the oven starts immediately."
+  },
+  {
+    "id": "Q24",
+    "question": "What is the maximum weight for Auto Defrost on my GE microwave?",
+    "brand": "GE",
+    "appliance_type": "microwave",
+    "file": "ge_vernoa_microwave.pdf",
+    "gold_pages": [
+      10
+    ],
+    "category": "spec",
+    "answerable": true,
+    "reference_answer": "Auto Defrost is for meat, poultry and fish weighing up to 2.5 pounds (press Auto Defrost repeatedly to select the weight, then Start)."
+  },
+  {
+    "id": "Q25",
+    "question": "My GE microwave makes a dull thumping noise while defrosting. Is that a problem?",
+    "brand": "GE",
+    "appliance_type": "microwave",
+    "file": "ge_vernoa_microwave.pdf",
+    "gold_pages": [
+      11
+    ],
+    "category": "troubleshooting",
+    "answerable": true,
+    "reference_answer": "No, a dull thumping noise during defrosting is normal when the oven is not operating at power level 10."
+  },
+  {
+    "id": "Q26",
+    "question": "Can I use an oven cleaner to clean the inside of my GE microwave?",
+    "brand": "GE",
+    "appliance_type": "microwave",
+    "file": "ge_vernoa_microwave.pdf",
+    "gold_pages": [
+      13
+    ],
+    "category": "maintenance",
+    "answerable": true,
+    "reference_answer": "No. Never use a commercial oven cleaner on any part of the microwave. Wipe spatters with a damp or sudsy cloth; baking soda and water keeps the inside fresh. Unplug before cleaning."
+  },
+  {
+    "id": "Q27",
+    "question": "How do I mute the beeper on my GE microwave?",
+    "brand": "GE",
+    "appliance_type": "microwave",
+    "file": "ge_vernoa_microwave.pdf",
+    "gold_pages": [
+      12
+    ],
+    "category": "how_to",
+    "answerable": true,
+    "reference_answer": "Press SOUND to switch between mute and normal."
+  },
+  {
+    "id": "Q28",
+    "question": "How often should I clean the air filter on my LG air conditioner?",
+    "brand": "LG",
+    "appliance_type": "air_conditioner",
+    "file": "LG_ac.pdf",
+    "gold_pages": [
+      20
+    ],
+    "category": "maintenance",
+    "answerable": true,
+    "reference_answer": "Check the air filter at least twice a month and clean it if needed: pull it out of the front grille, wash it in lukewarm water below 40°C (104°F), shake off excess water and replace it."
+  },
+  {
+    "id": "Q29",
+    "question": "What does the Clean Filter light on my LG air conditioner mean and how do I turn it off?",
+    "brand": "LG",
+    "appliance_type": "air_conditioner",
+    "file": "LG_ac.pdf",
+    "gold_pages": [
+      17
+    ],
+    "category": "troubleshooting",
+    "answerable": true,
+    "reference_answer": "It lights after 250 hours of operation as a reminder to clean the filter. After cleaning, press Temp up and down together on the unit control panel (not the remote) to turn it off."
+  },
+  {
+    "id": "Q30",
+    "question": "My LG air conditioner doesn't feel cold enough. What should I check?",
+    "brand": "LG",
+    "appliance_type": "air_conditioner",
+    "file": "LG_ac.pdf",
+    "gold_pages": [
+      21,
+      22
+    ],
+    "category": "troubleshooting",
+    "answerable": true,
+    "reference_answer": "Check the temperature setting, clean a clogged air filter, make sure outside airflow is not blocked (over 20 inches of clearance behind the unit), close doors and windows and check for heat sources in the room."
+  },
+  {
+    "id": "Q31",
+    "question": "Water is dripping from the back of my LG window air conditioner. Is that normal?",
+    "brand": "LG",
+    "appliance_type": "air_conditioner",
+    "file": "LG_ac.pdf",
+    "gold_pages": [
+      21,
+      22
+    ],
+    "category": "troubleshooting",
+    "answerable": true,
+    "reference_answer": "Yes. Water dripping from the rear of the unit is normal; it is condensate, especially in hot, humid weather."
+  },
+  {
+    "id": "Q32",
+    "question": "Can I use an extension cord with my LG window air conditioner?",
+    "brand": "LG",
+    "appliance_type": "air_conditioner",
+    "file": "LG_ac.pdf",
+    "gold_pages": [
+      9
+    ],
+    "category": "spec",
+    "answerable": true,
+    "reference_answer": "No. Do not use an extension cord, surge protector or multi-outlet adapter. Use a 125V, 3-wire grounding wall receptacle rated 15A with a 15A time-delay fuse or circuit breaker."
+  },
+  {
+    "id": "Q33",
+    "question": "What temperature range can I set on my LG air conditioner?",
+    "brand": "LG",
+    "appliance_type": "air_conditioner",
+    "file": "LG_ac.pdf",
+    "gold_pages": [
+      17
+    ],
+    "category": "spec",
+    "answerable": true,
+    "reference_answer": "The thermostat can be set between 60°F and 86°F (16°C to 30°C)."
+  },
+  {
+    "id": "Q34",
+    "question": "My LG air conditioner shows CH in the display. What should I do?",
+    "brand": "LG",
+    "appliance_type": "air_conditioner",
+    "file": "LG_ac.pdf",
+    "gold_pages": [
+      22
+    ],
+    "category": "error_code",
+    "answerable": true,
+    "reference_answer": "If CH appears in the display, call LG at 1-800-243-0000."
+  },
+  {
+    "id": "Q35",
+    "question": "What battery does the LG air conditioner remote use?",
+    "brand": "LG",
+    "appliance_type": "air_conditioner",
+    "file": "LG_ac.pdf",
+    "gold_pages": [
+      17
+    ],
+    "category": "spec",
+    "answerable": true,
+    "reference_answer": "One new AAA 1.5V battery (do not use rechargeable batteries)."
+  },
+  {
+    "id": "Q36",
+    "question": "How do I reset my Netgear R7000 router to factory settings?",
+    "brand": "Netgear",
+    "appliance_type": "router",
+    "file": "netgear_router.pdf",
+    "gold_pages": [
+      166,
+      11,
+      159
+    ],
+    "category": "how_to",
+    "answerable": true,
+    "reference_answer": "Use a paper clip to press and hold the Reset button on the back of the router for at least seven seconds; the router resets to factory defaults."
+  },
+  {
+    "id": "Q37",
+    "question": "What is the default login username and password for my Netgear router?",
+    "brand": "Netgear",
+    "appliance_type": "router",
+    "file": "netgear_router.pdf",
+    "gold_pages": [
+      166,
+      135
+    ],
+    "category": "spec",
+    "answerable": true,
+    "reference_answer": "User name: admin, password: password (both case-sensitive); log in at www.routerlogin.net or www.routerlogin.com."
+  },
+  {
+    "id": "Q38",
+    "question": "How do I connect a device to my Netgear router using WPS?",
+    "brand": "Netgear",
+    "appliance_type": "router",
+    "file": "netgear_router.pdf",
+    "gold_pages": [
+      15,
+      104
+    ],
+    "category": "how_to",
+    "answerable": true,
+    "reference_answer": "Make sure the router's Power LED is lit, press the WPS button on the router, then within two minutes press the WPS button on the device or follow its WPS instructions."
+  },
+  {
+    "id": "Q39",
+    "question": "How long can the WiFi password be on my Netgear router?",
+    "brand": "Netgear",
+    "appliance_type": "router",
+    "file": "netgear_router.pdf",
+    "gold_pages": [
+      107
+    ],
+    "category": "spec",
+    "answerable": true,
+    "reference_answer": "The network key (passphrase) is a text string from 8 to 63 characters, set under Wireless > Security Options."
+  },
+  {
+    "id": "Q40",
+    "question": "What is a guest network on my Netgear router?",
+    "brand": "Netgear",
+    "appliance_type": "router",
+    "file": "netgear_router.pdf",
+    "gold_pages": [
+      107
+    ],
+    "category": "how_to",
+    "answerable": true,
+    "reference_answer": "A guest network lets visitors use the Internet without your wireless security key; you can add one for each band (2.4 GHz and 5 GHz)."
+  },
+  {
+    "id": "Q41",
+    "question": "The Power LED on my Netgear router is off or blinking. What should I do?",
+    "brand": "Netgear",
+    "appliance_type": "router",
+    "file": "netgear_router.pdf",
+    "gold_pages": [
+      158
+    ],
+    "category": "troubleshooting",
+    "answerable": true,
+    "reference_answer": "Make sure the power adapter is securely connected to the router and to a working outlet, and that you use the NETGEAR-supplied adapter. A slow continuous blink can mean the firmware is corrupted."
+  },
+  {
+    "id": "Q42",
+    "question": "Which USB drive formats does my Netgear R7000 support?",
+    "brand": "Netgear",
+    "appliance_type": "router",
+    "file": "netgear_router.pdf",
+    "gold_pages": [
+      62
+    ],
+    "category": "spec",
+    "answerable": true,
+    "reference_answer": "FAT16, FAT32, NTFS (including with compression), Ext2/Ext3/Ext4, XFS, HFS and HFS+ for full read/write access."
+  },
+  {
+    "id": "Q43",
+    "question": "Where should I place my Netgear router for the best WiFi signal?",
+    "brand": "Netgear",
+    "appliance_type": "router",
+    "file": "netgear_router.pdf",
+    "gold_pages": [
+      12
+    ],
+    "category": "how_to",
+    "answerable": true,
+    "reference_answer": "Near the center of the area where devices are used, in line of sight, elevated, with few walls/ceilings in between, near a power outlet, and away from electrical devices such as microwaves, cordless phones and home security systems."
+  },
+  {
+    "id": "Q44",
+    "question": "How do I set up parental controls on my Netgear router?",
+    "brand": "Netgear",
+    "appliance_type": "router",
+    "file": "netgear_router.pdf",
+    "gold_pages": [
+      52
+    ],
+    "category": "how_to",
+    "answerable": true,
+    "reference_answer": "Log in to the router, select Parental Controls, click Windows Users or Mac Users, and follow the instructions to download and install the NETGEAR Live Parental Controls utility."
+  },
+  {
+    "id": "Q45",
+    "question": "What is the default IP address of my Netgear router?",
+    "brand": "Netgear",
+    "appliance_type": "router",
+    "file": "netgear_router.pdf",
+    "gold_pages": [
+      166,
+      135,
+      99,
+      160
+    ],
+    "category": "spec",
+    "answerable": true,
+    "reference_answer": "The default LAN IP address is 192.168.1.1 (subnet mask 255.255.255.0)."
+  },
+  {
+    "id": "Q46",
+    "question": "Can I control my LG LW8016ER air conditioner with Amazon Alexa or a phone app?",
+    "brand": "LG",
+    "appliance_type": "air_conditioner",
+    "file": null,
+    "gold_pages": [],
+    "category": "unanswerable",
+    "answerable": false,
+    "reference_answer": "Not covered in the available manuals; the system should say it could not find this."
+  },
+  {
+    "id": "Q47",
+    "question": "How do I connect my GE microwave to my home Wi-Fi network?",
+    "brand": "GE",
+    "appliance_type": "microwave",
+    "file": null,
+    "gold_pages": [],
+    "category": "unanswerable",
+    "answerable": false,
+    "reference_answer": "Not covered in the available manuals; the system should say it could not find this."
+  },
+  {
+    "id": "Q48",
+    "question": "How do I use the air fry mode on my GE microwave?",
+    "brand": "GE",
+    "appliance_type": "microwave",
+    "file": null,
+    "gold_pages": [],
+    "category": "unanswerable",
+    "answerable": false,
+    "reference_answer": "Not covered in the available manuals; the system should say it could not find this."
+  },
+  {
+    "id": "Q49",
+    "question": "How do I connect my Samsung washer to the SmartThings app?",
+    "brand": "Samsung",
+    "appliance_type": "washer",
+    "file": null,
+    "gold_pages": [],
+    "category": "unanswerable",
+    "answerable": false,
+    "reference_answer": "Not covered in the available manuals; the system should say it could not find this."
+  },
+  {
+    "id": "Q50",
+    "question": "What does error code E15 mean on my Bosch dishwasher?",
+    "brand": null,
+    "appliance_type": null,
+    "file": null,
+    "gold_pages": [],
+    "category": "unanswerable",
+    "answerable": false,
+    "reference_answer": "Not covered in the available manuals; the system should say it could not find this."
+  }
+]
